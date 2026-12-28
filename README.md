@@ -1,19 +1,19 @@
-⚡ Hexer-527
+⚡ HEXER-527
 
 <p align="center">
   <b>Modular Python-Based Security Auditing Project</b>
 </p><p align="center">
-  <img src="https://img.shields.io/badge/Project-Hexer--527-red?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Project-HEXER--527-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Python-3-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Platform-Termux%20%7C%20Linux-black?style=for-the-badge">
   <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge">
 </p>---
 
-📌 About
+📌 ABOUT
 
-Hexer-527 is a modular Python-based project designed for security auditing, system information, tool catalog management, dependency management, and command-line utilities.
+HEXER-527 is a modular Python-based project designed for educational security auditing, system information, tool catalog management, dependency management, and command-line utilities.
 
-✨ Features
+✨ FEATURES
 
 - Modular Python Architecture
 - Command-Line Interface
@@ -21,13 +21,90 @@ Hexer-527 is a modular Python-based project designed for security auditing, syst
 - Browser Utilities
 - Tool Catalog Management
 - Dependency Management
-- SHA-256 Integrity Verification
+- SHA-256 Verification
 - Installation Support
 - Logging and Error Handling
 - Registry Management
-- Automated Testing
 
-📂 Project Structure
+---
+
+🚀 INSTALLATION GUIDE
+
+STEP 01 — Update Termux
+
+pkg update -y && pkg upgrade -y
+
+STEP 02 — Install Required Packages
+
+pkg install git python coreutils nano -y
+
+STEP 03 — Clone Repository
+
+git clone https://github.com/hexfade527/Hexer-527.git
+
+STEP 04 — Enter Project Directory
+
+cd ~/Hexer-527
+
+STEP 05 — Set Executable Permission
+
+chmod +x install.sh
+
+STEP 06 — Install Python Dependencies
+
+python -m pip install -r requirements.txt
+
+STEP 07 — Run Installer
+
+./install.sh
+
+STEP 08 — Launch HEXER-527
+
+python main.py
+
+---
+
+🧪 TESTING
+
+Run Unit Tests
+
+python -m unittest discover -s tests -v
+
+Check Python Syntax
+
+python -m compileall -q .
+
+---
+
+🔐 SHA-256 INTEGRITY
+
+Generate SHA-256 Checksums
+
+find . -type f -not -path "./.git/*" -not -name "SHA256SUMS" -exec sha256sum {} \; > SHA256SUMS
+
+Verify File Integrity
+
+sha256sum -c SHA256SUMS
+
+---
+
+🔄 UPDATE PROJECT
+
+Enter Project Directory
+
+cd ~/Hexer-527
+
+Pull Latest Changes
+
+git pull origin main
+
+Update Dependencies
+
+python -m pip install -r requirements.txt
+
+---
+
+📂 PROJECT STRUCTURE
 
 Hexer-527/
 ├── LICENSE
@@ -44,111 +121,30 @@ Hexer-527/
 ├── tests/
 └── utils/
 
-📱 Requirements
+---
 
-- Android / Linux
-- Termux
-- Python 3
-- Git
-- Internet Connection
-
-🚀 Installation (Termux)
-
-1. Update Packages
-
-pkg update -y && pkg upgrade -y
-
-2. Install Required Packages
-
-pkg install git python coreutils -y
-
-3. Clone Repository
-
-git clone https://github.com/hexfade527/Hexer-527.git
-
-4. Enter Project Directory
-
-cd Hexer-527
-
-5. Set Script Permissions
-
-chmod +x install.sh
-
-6. Install Python Dependencies
-
-python -m pip install -r requirements.txt
-
-7. Run Installer
-
-./install.sh
-
-▶️ Run Project
-
-python main.py
-
-🧪 Run Tests
-
-python -m unittest discover -s tests -v
-
-🔍 Check Python Syntax
-
-python -m compileall -q .
-
-🔐 SHA-256 Integrity Verification
-
-Generate Checksums
-
-find . -type f \
--not -path "./.git/*" \
--not -name "SHA256SUMS" \
--exec sha256sum {} \; > SHA256SUMS
-
-Verify Files
-
-sha256sum -c SHA256SUMS
-
-🔄 Update Project
-
-cd ~/Hexer-527
-git pull origin main
-python -m pip install -r requirements.txt
-
-🛠️ Troubleshooting
-
-Permission Denied:
-
-chmod +x install.sh
-
-Missing Python Module:
-
-python -m pip install -r requirements.txt
-
-Check Python Version:
-
-python --version
-
-Check Git Version:
-
-git --version
-
-⚠️ Disclaimer
+⚠️ DISCLAIMER
 
 This project is intended for educational purposes and authorized security auditing in controlled environments.
 
-Only use this project on systems you own or have explicit permission to assess.
+- Only use on systems you own or have permission to assess.
+- Do not use the project for unauthorized access.
+- The author is not responsible for misuse.
 
-The author is not responsible for misuse.
+---
 
-👨‍💻 Author
+👨‍💻 AUTHOR
 
-Hex Fade
+HEX FADE
 
-GitHub: https://github.com/hexfade527
+GitHub: "@hexfade527" (https://github.com/hexfade527)
 
-Repository: https://github.com/hexfade527/Hexer-527
+Repository: "HEXER-527" (https://github.com/hexfade527/Hexer-527)
 
 ---
 
 <p align="center">
-  <b>HEXER-527 | BUILD • LEARN • IMPROVE</b>
+  <b>HEXER-527</b>
+  <br>
+  BUILD • LEARN • IMPROVE
 </p>
