@@ -1,55 +1,154 @@
-# HEX-M v1.0.0
+⚡ Hexer-527
 
-Menu-driven tool manager for Termux and Debian PRoot. 818 catalog entries in 30 categories:
-684 Termux packages, 102 PyPI projects and 32 Git repositories.
+<p align="center">
+  <b>Modular Python-Based Security Auditing Project</b>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Project-Hexer--527-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Termux%20%7C%20Linux-black?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge">
+</p>---
 
-## Install (Termux)
+📌 About
 
-Run `termux-setup-storage` once, download HEX-M.zip, then:
+Hexer-527 is a modular Python-based project designed for security auditing, system information, tool catalog management, dependency management, and command-line utilities.
 
-    pkg install -y unzip && unzip ~/storage/downloads/HEX-M.zip -d ~
-    bash ~/HEX-M/install.sh
+✨ Features
 
-Debian PRoot: unzip, then `bash install.sh` as the PRoot root user.
-Later, start it with `hexm`. Add `~/.hex-m/bin` to PATH for pip and Git tools.
+- Modular Python Architecture
+- Command-Line Interface
+- System Information
+- Browser Utilities
+- Tool Catalog Management
+- Dependency Management
+- SHA-256 Integrity Verification
+- Installation Support
+- Logging and Error Handling
+- Registry Management
+- Automated Testing
 
-If you host this yourself, publish the zip with its SHA-256 over HTTPS and have users check it
-before running anything. `SHA256SUMS` detects damaged or edited files; it does not prove who made them.
-Delete or regenerate it after changing the code or registry.
+📂 Project Structure
 
-## What the metadata means
+Hexer-527/
+├── LICENSE
+├── README.md
+├── banner.py
+├── config.py
+├── main.py
+├── install.sh
+├── requirements.txt
+├── core/
+├── modules/
+├── registry/
+├── tools/
+├── tests/
+└── utils/
 
-- Termux entries are read from the official `termux/termux-packages` build recipes
-  (description, license, dependencies, excluded architectures). Not every one was installed.
-- PyPI entries come from the PyPI API. Termux support is **unverified**; native code may fail to build.
-- Git entries were checked with `git ls-remote`. Those without an entry script are cloned only.
-- On Debian, a Termux entry is installed with apt only if the package exists, and you are asked to
-  confirm when its homepage differs.
+📱 Requirements
 
-## Testing status
+- Android / Linux
+- Termux
+- Python 3
+- Git
+- Internet Connection
 
-    python -m unittest discover -s tests
-    python main.py --validate
+🚀 Installation (Termux)
 
-Unit tests simulate the ARM and package-manager cases. A real pip and Git install, update and removal
-were run on x86_64 Ubuntu. **Nothing has been run on ARMv7, AArch64, Termux or a PRoot yet.**
+1. Update Packages
 
-## Deliberately left out
+pkg update -y && pkg upgrade -y
 
-Password crackers, login brute-forcers, content/subdomain brute-forcers, exploitation frameworks
-and tunnelling meant to evade detection. Use scanners only on systems you are authorized to test.
-Lab entries are intentionally vulnerable: run them on an isolated, local network only.
+2. Install Required Packages
 
-## Regenerate the catalog
+pkg install git python coreutils -y
 
-Edit `tools/catalog.py`, get the termux-packages source, then:
+3. Clone Repository
 
-    git clone --depth 1 https://github.com/termux/termux-packages
-    python tools/build_registry.py termux-packages
+git clone https://github.com/hexfade527/Hexer-527.git
 
-## Known limits
+4. Enter Project Directory
 
-- Rollback removes packages added during the failed attempt; it cannot undo a package's own scripts
-  or upgrades to packages you already had.
-- Git updates follow the default branch; pip installs take the latest release.
-- Data lives in `~/.hex-m` (state, history, venvs, repositories).
+cd Hexer-527
+
+5. Set Script Permissions
+
+chmod +x install.sh
+
+6. Install Python Dependencies
+
+python -m pip install -r requirements.txt
+
+7. Run Installer
+
+./install.sh
+
+▶️ Run Project
+
+python main.py
+
+🧪 Run Tests
+
+python -m unittest discover -s tests -v
+
+🔍 Check Python Syntax
+
+python -m compileall -q .
+
+🔐 SHA-256 Integrity Verification
+
+Generate Checksums
+
+find . -type f \
+-not -path "./.git/*" \
+-not -name "SHA256SUMS" \
+-exec sha256sum {} \; > SHA256SUMS
+
+Verify Files
+
+sha256sum -c SHA256SUMS
+
+🔄 Update Project
+
+cd ~/Hexer-527
+git pull origin main
+python -m pip install -r requirements.txt
+
+🛠️ Troubleshooting
+
+Permission Denied:
+
+chmod +x install.sh
+
+Missing Python Module:
+
+python -m pip install -r requirements.txt
+
+Check Python Version:
+
+python --version
+
+Check Git Version:
+
+git --version
+
+⚠️ Disclaimer
+
+This project is intended for educational purposes and authorized security auditing in controlled environments.
+
+Only use this project on systems you own or have explicit permission to assess.
+
+The author is not responsible for misuse.
+
+👨‍💻 Author
+
+Hex Fade
+
+GitHub: https://github.com/hexfade527
+
+Repository: https://github.com/hexfade527/Hexer-527
+
+---
+
+<p align="center">
+  <b>HEXER-527 | BUILD • LEARN • IMPROVE</b>
+</p>
