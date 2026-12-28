@@ -1,110 +1,107 @@
 ⚡ HEXER-527
 
-<p align="center">
-  <b>Modular Python-Based Security Auditing Project</b>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Project-HEXER--527-red?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Python-3-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Platform-Termux%20%7C%20Linux-black?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge">
-</p>---
+A modular Python-based security auditing console for Android Termux and Linux. HEXER-527 organizes its functionality into separate core components, feature modules, utilities, and registry systems through a structured command-line interface.
 
-📌 ABOUT
+The project is designed to provide an organized environment for system information, dependency management, tool catalog management, registry operations, and security-auditing utilities.
 
-HEXER-527 is a modular Python-based project designed for educational security auditing, system information, tool catalog management, dependency management, and command-line utilities.
+Legal & Ethical Use
 
-✨ FEATURES
+HEXER-527 is intended for educational purposes and authorized security auditing.
 
-- Modular Python Architecture
-- Command-Line Interface
-- System Information
-- Browser Utilities
-- Tool Catalog Management
-- Dependency Management
-- SHA-256 Verification
-- Installation Support
-- Logging and Error Handling
-- Registry Management
+Only use this project on systems, networks, or accounts you own or have explicit authorization to test. Users are responsible for complying with applicable laws and obtaining permission before conducting security assessments.
 
----
+Core Components
 
-🚀 INSTALLATION GUIDE
+Category| Components
+Core Architecture| Architecture, Bootstrap, Logger
+Dependency Management| Dependency Manager, Installer
+Registry Management| Registry, Categories
+File Verification| SHA-256 Verifier
+System Information| System Information, Architecture Detection
+Browser Utilities| Browser Module
+Search & History| Search, History
+Utilities| Colors, Checker, Helpers, Menu
+Testing| Architecture, Installer, Registry
 
-STEP 01 — Update Termux
+The project separates its functionality into independent modules. Core components handle shared operations, while modules and utilities provide additional functionality.
 
+Installation
+
+# Update Termux
 pkg update -y && pkg upgrade -y
 
-STEP 02 — Install Required Packages
+# Install required packages
+pkg install git python coreutils -y
 
-pkg install git python coreutils nano -y
-
-STEP 03 — Clone Repository
-
+# Clone repository
 git clone https://github.com/hexfade527/Hexer-527.git
 
-STEP 04 — Enter Project Directory
+# Enter project directory
+cd Hexer-527
 
-cd ~/Hexer-527
-
-STEP 05 — Set Executable Permission
-
+# Set executable permission
 chmod +x install.sh
 
-STEP 06 — Install Python Dependencies
-
+# Install Python dependencies
 python -m pip install -r requirements.txt
 
-STEP 07 — Run Installer
-
+# Run installer
 ./install.sh
 
-STEP 08 — Launch HEXER-527
+The installation process prepares the project environment and runs its installer script. Python dependencies are managed through "requirements.txt".
+
+The installer should be reviewed before execution. Installation results depend on your operating system, available packages, architecture, and network connectivity.
+
+Running
 
 python main.py
 
----
+The application starts through its main Python entry point.
 
-🧪 TESTING
+The project includes separate modules for system information, browser utilities, search, history, and category management.
 
-Run Unit Tests
+Testing
+
+Run the project's unit tests:
 
 python -m unittest discover -s tests -v
 
-Check Python Syntax
+Check Python syntax:
 
 python -m compileall -q .
 
----
+Platform Compatibility
 
-🔐 SHA-256 INTEGRITY
+Primary Platform: Android Termux.
 
-Generate SHA-256 Checksums
+Other Target Environments:
 
-find . -type f -not -path "./.git/*" -not -name "SHA256SUMS" -exec sha256sum {} \; > SHA256SUMS
+- ARMv7 / ARMhf
+- ARM64 / AArch64
+- Debian Linux
+- Kali Linux
 
-Verify File Integrity
+Actual compatibility depends on Python version, system architecture, available dependencies, and individual component support.
 
-sha256sum -c SHA256SUMS
+Platform Notes
 
----
+Termux and conventional Linux distributions have different package-management environments.
 
-🔄 UPDATE PROJECT
+- Termux uses "pkg" for package management.
+- Debian and Kali Linux use "apt".
+- Python dependencies are installed through "pip".
+- Some external utilities may require platform-specific installation.
+- ARM-based devices may have different binary availability.
 
-Enter Project Directory
+Check your Python version:
 
-cd ~/Hexer-527
+python --version
 
-Pull Latest Changes
+Check system architecture:
 
-git pull origin main
+uname -m
 
-Update Dependencies
-
-python -m pip install -r requirements.txt
-
----
-
-📂 PROJECT STRUCTURE
+Project Structure
 
 Hexer-527/
 ├── LICENSE
@@ -114,26 +111,105 @@ Hexer-527/
 ├── main.py
 ├── install.sh
 ├── requirements.txt
+│
 ├── core/
+│   ├── __init__.py
+│   ├── architecture.py
+│   ├── bootstrap.py
+│   ├── dependency_manager.py
+│   ├── downloader.py
+│   ├── installer.py
+│   ├── logger.py
+│   ├── registry.py
+│   └── verifier.py
+│
 ├── modules/
+│   ├── __init__.py
+│   ├── browser.py
+│   ├── categories.py
+│   ├── history.py
+│   ├── search.py
+│   └── system_info.py
+│
 ├── registry/
+│   ├── categories.json
+│   └── tools.json
+│
 ├── tools/
+│   ├── build_registry.py
+│   └── catalog.py
+│
 ├── tests/
+│   ├── test_architecture.py
+│   ├── test_installer.py
+│   └── test_registry.py
+│
 └── utils/
+    ├── __init__.py
+    ├── checker.py
+    ├── colors.py
+    ├── helpers.py
+    └── menu.py
 
----
+Design Notes
 
-⚠️ DISCLAIMER
+- Modular Architecture: Components are separated according to their responsibilities.
+- Centralized Configuration: Project configuration is maintained in "config.py".
+- Dependency Management: Dedicated components handle dependency-related operations.
+- Architecture Detection: The project includes architecture-related detection functionality.
+- Registry System: JSON registry files organize categories and tool metadata.
+- Integrity Verification: The verifier component supports file verification.
+- Logging: A dedicated logger component handles application logging.
+- Testing: Unit tests cover architecture, installer, and registry components.
 
-This project is intended for educational purposes and authorized security auditing in controlled environments.
+File Integrity Verification
 
-- Only use on systems you own or have permission to assess.
-- Do not use the project for unauthorized access.
-- The author is not responsible for misuse.
+Generate a SHA-256 checksum manifest:
 
----
+find . -type f -not -path "./.git/*" -not -name "SHA256SUMS" -exec sha256sum {} \; > SHA256SUMS
 
-👨‍💻 AUTHOR
+Verify the files:
+
+sha256sum -c SHA256SUMS
+
+Updating
+
+Pull the latest changes:
+
+cd ~/Hexer-527
+git pull origin main
+
+Update Python dependencies:
+
+python -m pip install -r requirements.txt
+
+Troubleshooting
+
+Permission Denied
+
+chmod +x install.sh
+
+Missing Python Dependencies
+
+python -m pip install -r requirements.txt
+
+Check Git Installation
+
+git --version
+
+Check Python Installation
+
+python --version
+
+Disclaimer
+
+This project is intended for educational purposes and authorized security auditing.
+
+Only use the software on systems you own or have explicit permission to assess.
+
+The developer is not responsible for unauthorized or unlawful use.
+
+Author
 
 HEX FADE
 
@@ -146,5 +222,5 @@ Repository: "HEXER-527" (https://github.com/hexfade527/Hexer-527)
 <p align="center">
   <b>HEXER-527</b>
   <br>
-  BUILD • LEARN • IMPROVE
+  BUILD • LEARN • AUDIT • IMPROVE
 </p>
